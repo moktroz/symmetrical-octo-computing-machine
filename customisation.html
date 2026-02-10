@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MoHats - Customisation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MoHats</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="customisation.html">Customisation</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Customise Your Hat</h2>
+        <p>Select your preferred options below:</p>
+      
+        <form class="customisation-form">
+          <label for="color">Choose a color:</label><br>
+          <select id="color" name="color">
+            <option value="black">Black</option>
+            <option value="blue">Blue</option>
+            <option value="red">Red</option>
+          </select><br><br>
+      
+          <label for="material">Choose a material:</label><br>
+          <select id="material" name="material">
+            <option value="wool">Wool</option>
+            <option value="cotton">Cotton</option>
+            <option value="felt">Felt</option>
+          </select><br><br>
+      
+          <label for="pattern">Choose a pattern:</label><br>
+          <select id="pattern" name="pattern">
+            <option value="solid">Solid</option>
+            <option value="striped">Striped</option>
+            <option value="polka">Polka Dots</option>
+          </select><br><br>
+      
+          <button type="submit">Submit</button>
+        </form>
+        <div id="preview">
+            <h3>Hat Preview</h3>
+            <img id="hatPreviewImg" src="images/black-hat.jpg" alt="Hat Preview" class="product-img">
+          </div>
+          
+      </main>
+      
+    <footer class="footer-fixed">
+        <p>© 2025 MoHats</p>
+    </footer>
+    <script>
+        const colorSelect = document.getElementById("color");
+        const hatPreviewImg = document.getElementById("hatPreviewImg");
+      
+        colorSelect.addEventListener("change", function () {
+          const selectedColor = colorSelect.value;
+          hatPreviewImg.src = `images/${selectedColor}-hat.jpg`;
+          hatPreviewImg.alt = `${selectedColor} hat`;
+        });
+      </script>
+      
+</body>
+</html>
